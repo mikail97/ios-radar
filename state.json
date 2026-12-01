@@ -2,8 +2,8 @@
   "initialized": true,
   "latest_security_version": null,
   "latest_ipsw_fingerprint": "27.2.1-24B156",
-  "last_run": "2026-12-01T02:49:30+00:00",
-  "last_meaningful_run": "2026-12-01T02:49:30+00:00",
+  "last_run": "2026-12-01T20:00:01+00:00",
+  "last_meaningful_run": "2026-12-01T20:00:01+00:00",
   "last_stage_key": "rc:27.2:stale",
   "last_estimation": {
     "score": 40,
@@ -12,32 +12,28 @@
     "window": "la RC es antigua; esperaría nueva RC o señal pública",
     "recommendation": "No daría aviso fuerte todavía.",
     "reasons": [
-      "la RC tiene 42.4 días"
+      "la RC tiene 43.1 días"
     ],
     "stage_key": "rc:27.2:stale",
     "latest_rc": {
+      "key": "2d09b445033cc772c8316fe635ddcc67f0665d761ee7f3d661c01b2add609dcf",
       "source": "Apple Developer Releases",
       "title": "iPadOS 27.2 RC (24B115)",
-      "link": "https://developer.apple.com/news/releases/release-20261019b/",
-      "published": "Mon, 19 Oct 2026 10:00:00 PDT",
-      "datetime": "2026-10-19T17:00:00+00:00",
       "kind": "rc",
       "version": "27.2",
       "beta_number": null,
       "rc_number": 1,
-      "key": "2d09b445033cc772c8316fe635ddcc67f0665d761ee7f3d661c01b2add609dcf"
+      "datetime": "2026-10-19T17:00:00+00:00"
     },
     "latest_beta": {
+      "key": "a8dd09fb6772603dabe9db4a73f19fccc4d2672c5e0923bab95e9c25cd50ab9f",
       "source": "Apple Developer Releases",
       "title": "iOS 27.3 beta 3 (24C5058a)",
-      "link": "https://developer.apple.com/news/releases/release-20261130f/",
-      "published": "Mon, 30 Nov 2026 10:00:00 PST",
-      "datetime": "2026-11-30T18:00:00+00:00",
       "kind": "beta",
       "version": "27.3",
       "beta_number": 3,
       "rc_number": null,
-      "key": "a8dd09fb6772603dabe9db4a73f19fccc4d2672c5e0923bab95e9c25cd50ab9f"
+      "datetime": "2026-11-30T18:00:00+00:00"
     }
   },
   "event_history": [
