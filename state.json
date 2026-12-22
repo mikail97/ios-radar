@@ -2,8 +2,8 @@
   "initialized": true,
   "latest_security_version": null,
   "latest_ipsw_fingerprint": "27.3.1-24C101",
-  "last_run": "2026-12-22T16:15:44+00:00",
-  "last_meaningful_run": "2026-12-22T16:15:44+00:00",
+  "last_run": "2026-12-22T21:35:24+00:00",
+  "last_meaningful_run": "2026-12-22T21:35:24+00:00",
   "last_stage_key": "rc:27.3:stale",
   "last_estimation": {
     "score": 40,
@@ -12,7 +12,7 @@
     "window": "la RC es antigua; esperaría nueva RC o señal pública",
     "recommendation": "No daría aviso fuerte todavía.",
     "reasons": [
-      "la RC tiene 14.9 días"
+      "la RC tiene 15.1 días"
     ],
     "stage_key": "rc:27.3:stale",
     "latest_rc": {
@@ -26,17 +26,39 @@
       "datetime": "2026-12-07T18:00:00+00:00"
     },
     "latest_beta": {
-      "key": "e742c8dc496d2030b3754c3a0b4504b5ec093c3737ed645c6169cbfe1e740c37",
       "source": "Apple Developer Releases",
-      "title": "iOS 27.4 beta (24D5036h)",
+      "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+      "link": "https://developer.apple.com/news/releases/release-20261222f/",
+      "published": "Tue, 22 Dec 2026 10:00:00 PST",
+      "datetime": "2026-12-22T18:00:00+00:00",
       "kind": "beta",
       "version": "27.4",
-      "beta_number": null,
+      "beta_number": 1,
       "rc_number": null,
-      "datetime": "2026-12-15T18:00:00+00:00"
+      "key": "4e183428e761fa2b8ee8cd7a5bd07ff14b70d75520cfabdef6a764fd001652f6"
     }
   },
   "event_history": [
+    {
+      "key": "4e183428e761fa2b8ee8cd7a5bd07ff14b70d75520cfabdef6a764fd001652f6",
+      "source": "Apple Developer Releases",
+      "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+      "kind": "beta",
+      "version": "27.4",
+      "beta_number": 1,
+      "rc_number": null,
+      "datetime": "2026-12-22T18:00:00+00:00"
+    },
+    {
+      "key": "8583cd327b9447c45d2d2c85a4e5438f8e129eba742296f8eb3f4e870dbab081",
+      "source": "Apple Developer Releases",
+      "title": "iPadOS 27.4 beta 1 v2 (24D5036l)",
+      "kind": "beta",
+      "version": "27.4",
+      "beta_number": 1,
+      "rc_number": null,
+      "datetime": "2026-12-22T18:00:00+00:00"
+    },
     {
       "key": "9ee3ca2cc071b62fc9781f35fbad831640106f1596cec0a2b0f7e742388188ea",
       "source": "Apple Developer Releases",
@@ -816,26 +838,6 @@
       "beta_number": 8,
       "rc_number": null,
       "datetime": "2026-08-31T17:00:00+00:00"
-    },
-    {
-      "key": "4460dd6547ea7012222103f3ad07447a9247c70f4904717b97b2cbceeb2753ab",
-      "source": "Apple Developer Releases",
-      "title": "iOS 27.0 beta 7 (24A5424a)",
-      "kind": "beta",
-      "version": "27.0",
-      "beta_number": 7,
-      "rc_number": null,
-      "datetime": "2026-08-24T17:00:00+00:00"
-    },
-    {
-      "key": "eb582e84118878a348fa8318c5efc57912c12d7590d6f08d6efc1cb02a7aaee0",
-      "source": "Apple Developer Releases",
-      "title": "iPadOS 27.0 beta 7 (24A5424a)",
-      "kind": "beta",
-      "version": "27.0",
-      "beta_number": 7,
-      "rc_number": null,
-      "datetime": "2026-08-24T17:00:00+00:00"
     }
   ]
 }
