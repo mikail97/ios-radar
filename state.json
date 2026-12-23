@@ -2,8 +2,8 @@
   "initialized": true,
   "latest_security_version": null,
   "latest_ipsw_fingerprint": "27.3.1-24C101",
-  "last_run": "2026-12-22T21:35:24+00:00",
-  "last_meaningful_run": "2026-12-22T21:35:24+00:00",
+  "last_run": "2026-12-23T01:43:40+00:00",
+  "last_meaningful_run": "2026-12-23T01:43:40+00:00",
   "last_stage_key": "rc:27.3:stale",
   "last_estimation": {
     "score": 40,
@@ -12,7 +12,7 @@
     "window": "la RC es antigua; esperaría nueva RC o señal pública",
     "recommendation": "No daría aviso fuerte todavía.",
     "reasons": [
-      "la RC tiene 15.1 días"
+      "la RC tiene 15.3 días"
     ],
     "stage_key": "rc:27.3:stale",
     "latest_rc": {
@@ -26,16 +26,14 @@
       "datetime": "2026-12-07T18:00:00+00:00"
     },
     "latest_beta": {
+      "key": "4e183428e761fa2b8ee8cd7a5bd07ff14b70d75520cfabdef6a764fd001652f6",
       "source": "Apple Developer Releases",
       "title": "iOS 27.4 beta 1 v2 (24D5036l)",
-      "link": "https://developer.apple.com/news/releases/release-20261222f/",
-      "published": "Tue, 22 Dec 2026 10:00:00 PST",
-      "datetime": "2026-12-22T18:00:00+00:00",
       "kind": "beta",
       "version": "27.4",
       "beta_number": 1,
       "rc_number": null,
-      "key": "4e183428e761fa2b8ee8cd7a5bd07ff14b70d75520cfabdef6a764fd001652f6"
+      "datetime": "2026-12-22T18:00:00+00:00"
     }
   },
   "event_history": [
