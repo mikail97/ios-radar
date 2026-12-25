@@ -2,8 +2,8 @@
   "initialized": true,
   "latest_security_version": null,
   "latest_ipsw_fingerprint": "27.3.1-24C101",
-  "last_run": "2026-12-25T19:00:12+00:00",
-  "last_meaningful_run": "2026-12-25T19:00:12+00:00",
+  "last_run": "2026-12-25T23:19:40+00:00",
+  "last_meaningful_run": "2026-12-25T23:19:40+00:00",
   "last_stage_key": "rc:27.3:stale",
   "last_estimation": {
     "score": 40,
@@ -12,7 +12,7 @@
     "window": "la RC es antigua; esperaría nueva RC o señal pública",
     "recommendation": "No daría aviso fuerte todavía.",
     "reasons": [
-      "la RC tiene 18.0 días"
+      "la RC tiene 18.2 días"
     ],
     "stage_key": "rc:27.3:stale",
     "latest_rc": {
